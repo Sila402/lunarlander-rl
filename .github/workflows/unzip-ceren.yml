@@ -1,0 +1,20 @@
+name: unzip-ceren
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          Z=$(ls 3_Ceren*.zip 2>/dev/null | head -n 1)
+          [ -n "$Z" ] || exit 0
+          unzip -qo "$Z" -d /tmp/x
+          cp -r /tmp/x/3_Ceren/dosyalar/. .
+          git rm -q "$Z"
+          git add -A
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git commit -q -m "Add PPO, analysis, website and README"
+          git push
