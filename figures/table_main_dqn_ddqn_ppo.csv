@@ -1,0 +1,6 @@
+experiment,method,seeds,avg_return,success_rate_%,steps_to_200,train_time_s
+main,dqn,5,80.8 ± 104.8,32.0 ± 29.9,220000 ± 50990 (3/5 converged),645
+main,ddqn,5,127.3 ± 80.0,33.8 ± 32.5,197500 ± 62199 (4/5 converged),653
+main,ppo,5,252.8 ± 9.2,98.4 ± 2.2,563610 ± 66834 (5/5 converged),755
+baseline,random,5,-186.3 ± 9.2,0.0 ± 0.0,–,–
+baseline,heuristic,5,243.5 ± 9.9,92.0 ± 2.3,–,–

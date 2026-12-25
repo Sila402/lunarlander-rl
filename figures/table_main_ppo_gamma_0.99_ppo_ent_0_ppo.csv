@@ -1,0 +1,6 @@
+experiment,method,seeds,avg_return,success_rate_%,steps_to_200,train_time_s
+main,ppo,5,252.8 ± 9.2,98.4 ± 2.2,563610 ± 66834 (5/5 converged),755
+ppo_gamma_0.99,ppo,5,102.0 ± 73.8,32.2 ± 29.7,458752 ± 0 (1/5 converged),747
+ppo_ent_0,ppo,5,250.7 ± 6.5,98.6 ± 1.4,642253 ± 127079 (5/5 converged),691
+baseline,random,5,-186.3 ± 9.2,0.0 ± 0.0,–,–
+baseline,heuristic,5,243.5 ± 9.9,92.0 ± 2.3,–,–

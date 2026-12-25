@@ -1,0 +1,12 @@
+method,seeds,mean_return,landed on pad,landed off pad,crashed,flew away,time limit,mean_length,replayed_on
+Q-learning (one-step),5,-45.0,5.0,7.8,68.6,9.0,9.6,372.7,Windows (training machine)
+SARSA (one-step),5,-52.8,4.8,7.4,63.8,12.2,11.8,372.7,Windows (training machine)
+Q(lambda),5,122.9,34.2,21.6,34.0,2.4,7.8,383.5,Windows (training machine)
+SARSA(lambda),5,119.9,30.2,29.4,28.6,4.2,7.6,404.5,Windows (training machine)
+Approx. Q(lambda),5,215.3,48.2,39.2,7.8,0.8,4.0,294.3,Windows (training machine)
+Approx. SARSA(lambda),5,216.4,56.6,33.8,6.6,0.2,2.8,340.7,Windows (training machine)
+DQN,5,80.8,32.0,2.8,4.6,1.8,58.8,740.7,Linux (as trained on Colab)
+Double DQN,5,127.2,35.0,2.2,6.4,0.0,56.4,729.3,Linux (as trained on Colab)
+PPO,5,252.8,99.2,0.0,0.0,0.0,0.8,362.1,Linux (as trained on Colab)
+Random,5,-186.3,0.0,0.0,92.0,8.0,0.0,90.5,Linux (as trained on Colab)
+Heuristic,5,243.5,79.8,13.6,2.6,2.8,1.2,246.0,Linux (as trained on Colab)

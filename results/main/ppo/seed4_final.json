@@ -1,0 +1,26 @@
+{
+  "mean_return": 251.61743695389342,
+  "std_return": 25.1359883574658,
+  "success_rate": 0.99,
+  "mean_length": 366.34,
+  "train_time_s": 739.0004839897156,
+  "cfg": {
+    "total_steps": 1000000,
+    "n_envs": 16,
+    "n_steps": 1024,
+    "epochs": 4,
+    "minibatch": 64,
+    "lr": 0.0003,
+    "gamma": 0.999,
+    "gae_lambda": 0.98,
+    "clip": 0.2,
+    "vf_coef": 0.5,
+    "ent_coef": 0.01,
+    "max_grad_norm": 0.5,
+    "hidden": 64,
+    "shaping": null,
+    "anneal_lr": false,
+    "eval_every": 65536,
+    "eval_episodes": 20
+  }
+}
