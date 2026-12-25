@@ -1,0 +1,19 @@
+name: unzip
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          [ -f 2_Umut_FINAL.zip ] || exit 0
+          unzip -qo 2_Umut_FINAL.zip -d /tmp/x
+          cp -r /tmp/x/2_Umut/dosyalar/. .
+          git rm -q 2_Umut_FINAL.zip
+          git add -A
+          git config user.name "stiagan"
+          git config user.email "stiagan@users.noreply.github.com"
+          git commit -q -m "Add approximate Q-learning, DQN and Double DQN"
+          git push
