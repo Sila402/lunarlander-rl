@@ -1,0 +1,5 @@
+experiment,method,seeds,avg_return,success_rate_%,steps_to_200,train_time_s
+approx,approxq,5,215.3 ± 6.3,80.0 ± 2.4,2040000 ± 241661 (5/5 converged),732
+approx,approxsarsa,5,216.4 ± 6.9,80.2 ± 4.5,2060000 ± 174356 (5/5 converged),676
+baseline,random,5,-186.3 ± 9.2,0.0 ± 0.0,–,–
+baseline,heuristic,5,243.5 ± 9.9,92.0 ± 2.3,–,–

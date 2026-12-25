@@ -1,0 +1,11 @@
+\begin{tabular}{llrllll}
+\toprule
+experiment & method & seeds & avg\_return & success\_rate\_\% & steps\_to\_200 & train\_time\_s \\
+\midrule
+main & ddqn & 5 & 127.3 ± 80.0 & 33.8 ± 32.5 & 197500 ± 62199 (4/5 converged) & 653 \\
+lr\_1e-3 & ddqn & 5 & 153.2 ± 80.7 & 47.8 ± 35.1 & 158000 ± 58788 (5/5 converged) & 657 \\
+lr\_1e-4 & ddqn & 5 & 74.4 ± 52.5 & 21.2 ± 18.0 & 230000 ± 0 (1/5 converged) & 633 \\
+baseline & random & 5 & -186.3 ± 9.2 & 0.0 ± 0.0 & – & – \\
+baseline & heuristic & 5 & 243.5 ± 9.9 & 92.0 ± 2.3 & – & – \\
+\bottomrule
+\end{tabular}

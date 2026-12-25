@@ -1,0 +1,27 @@
+{
+  "mean_return": 155.25997954948352,
+  "std_return": 115.28682920773825,
+  "success_rate": 0.5,
+  "mean_length": 634.29,
+  "train_time_s": 641.9078273773193,
+  "cfg": {
+    "total_steps": 300000,
+    "lr": 0.0005,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "buffer_size": 100000,
+    "learning_starts": 1000,
+    "train_freq": 4,
+    "target_update": 1000,
+    "tau": 1.0,
+    "eps_start": 1.0,
+    "eps_min": 0.01,
+    "eps_decay": 0.999995,
+    "eps_schedule": "exp",
+    "hidden": 128,
+    "double": true,
+    "shaping": null,
+    "eval_every": 10000,
+    "eval_episodes": 20
+  }
+}
