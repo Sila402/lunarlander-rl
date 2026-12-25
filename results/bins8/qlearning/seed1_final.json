@@ -1,0 +1,46 @@
+{
+  "mean_return": -8.945573758135145,
+  "std_return": 172.47395811081537,
+  "success_rate": 0.17,
+  "mean_length": 496.38,
+  "train_time_s": 163.14932322502136,
+  "episodes": 9007,
+  "n_states": 1048576,
+  "states_visited": 33756,
+  "cfg": {
+    "total_steps": 3000000,
+    "alpha": 0.1,
+    "gamma": 0.99,
+    "eps_start": 1.0,
+    "eps_min": 0.01,
+    "eps_decay": 0.9995,
+    "bins": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "lows": [
+      -1.0,
+      -0.1,
+      -1.5,
+      -2.0,
+      -0.8,
+      -1.5
+    ],
+    "highs": [
+      1.0,
+      1.5,
+      1.5,
+      0.5,
+      0.8,
+      1.5
+    ],
+    "sarsa": false,
+    "shaping": null,
+    "eval_every": 100000,
+    "eval_episodes": 20
+  }
+}

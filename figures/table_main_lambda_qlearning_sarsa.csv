@@ -1,0 +1,7 @@
+experiment,method,seeds,avg_return,success_rate_%,steps_to_200,train_time_s
+main,qlearning,5,-45.0 ± 24.8,6.4 ± 3.7,never,178
+main,sarsa,5,-52.8 ± 15.3,6.8 ± 3.8,never,170
+lambda,qlearning,5,122.9 ± 23.2,46.2 ± 9.0,5450000 ± 1650000 (2/5 converged),1192
+lambda,sarsa,5,119.9 ± 19.9,43.2 ± 6.4,8000000 ± 1846619 (4/5 converged),1149
+baseline,random,5,-186.3 ± 9.2,0.0 ± 0.0,–,–
+baseline,heuristic,5,243.5 ± 9.9,92.0 ± 2.3,–,–

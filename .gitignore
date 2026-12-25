@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+logs/
+results/**/*_model.pt
+# models of the reported runs are kept, so videos and the failure analysis can be reproduced without training
+!results/main/**/*_model.pt
+!results/lambda/**/*_model.pt
+!results/approx/**/*_model.pt
+.venv/
